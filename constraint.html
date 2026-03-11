@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Constraint Example</title>
+</head>
+<body>
+    <h1>Check the console and popup</h1>
+
+    <script>
+        let number = prompt("Enter a number greater than 10:");
+        number = Number(number);
+
+        if (number > 10) {
+            alert("You entered a valid number: " + number);
+            console.log("Valid number:", number);
+        } else {
+            alert("Invalid number! It must be greater than 10.");
+            console.log("Invalid input:", number);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Window Events</title>
+    <style>
+        body {
+            height: 2000px; /* For scroll demonstration */
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Window Events Example</h2>
+<h2>mithra63</h2>
+<p>Open console and try resizing, scrolling, or switching tabs.</p>
+
+<script>
+// When page is fully loaded
+window.onload = () => console.log("Page Loaded");
+
+// When window is resized
+window.onresize = () => console.log("Window Resized");
+
+// When user scrolls
+window.onscroll = () => console.log("Scrolling...");
+
+// When tab/window is active
+window.onfocus = () => console.log("Window Active");
+
+// When tab/window is inactive
+window.onblur = () => console.log("Window Inactive");
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keyboard Events</title>
+</head>
+
+<body>
+
+<h2>Keyboard Events Example</h2>
+<h2>mithra63</h2>
+<p id="output">Press any key...</p>
+
+<script>
+// Detect key pressed (keydown)
+document.addEventListener("keydown", function(e){
+    console.log("Key Down:", e.key);
+    document.getElementById("output").innerText = 
+        "Key Down: " + e.key;
+});
+
+// Detect key released (keyup)
+document.addEventListener("keyup", function(e){
+    console.log("Key Up:", e.key);
+    document.getElementById("output").innerText = 
+        "Key Up: " + e.key;
+});
+
+// Keypress event (deprecated, optional)
+document.addEventListener("keypress", function(e){
+    console.log("Key Press:", e.key);
+});
+</script>
+
+</body>
+</html>

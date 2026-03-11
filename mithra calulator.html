@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mithra Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f8;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        input {
+            padding: 8px;
+            width: 150px;
+            margin: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        #result {
+            color: blue;
+            margin-top: 15px;
+        }
+
+        .calculator {
+            background: white;
+            display: inline-block;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="calculator">
+
+<h2>Mithra Calculator</h2>
+
+Number 1: <br>
+<input type="number" id="num1"><br>
+
+Number 2: <br>
+<input type="number" id="num2"><br><br>
+
+<button onclick="add()">Add</button>
+<button onclick="sub()">Subtract</button>
+<button onclick="mul()">Multiply</button>
+<button onclick="div()">Divide</button>
+<button onclick="clearAll()">Clear</button>
+
+<h3 id="result"></h3>
+
+</div>
+
+<script>
+function getValues() {
+    let n1 = Number(document.getElementById("num1").value);
+    let n2 = Number(document.getElementById("num2").value);
+    return [n1, n2];
+}
+
+function add() {
+    let [n1, n2] = getValues();
+    document.getElementById("result").innerText = "Result: " + (n1 + n2);
+}
+
+function sub() {
+    let [n1, n2] = getValues();
+    document.getElementById("result").innerText = "Result: " + (n1 - n2);
+}
+
+function mul() {
+    let [n1, n2] = getValues();
+    document.getElementById("result").innerText = "Result: " + (n1 * n2);
+}
+
+function div() {
+    let [n1, n2] = getValues();
+    document.getElementById("result").innerText = "Result: " + (n1 / n2);
+}
+
+function clearAll() {
+    document.getElementById("num1").value = "";
+    document.getElementById("num2").value = "";
+    document.getElementById("result").innerText = "";
+}
+</script>
+
+</body>
+</html>

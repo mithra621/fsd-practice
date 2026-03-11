@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events Demo</title>
+</head>
+
+<body>
+
+<h2>Mouse Events Example</h2>
+<h2>mithra63</h2>
+
+<button id="btn">Click Me</button>
+
+<script>
+
+let btn = document.getElementById("btn");
+
+btn.onclick = () => alert("Clicked");
+btn.ondblclick = () => alert("Double Clicked");
+
+btn.onmouseover = () => btn.style.background = "yellow";
+btn.onmouseout = () => btn.style.background = "";
+
+btn.onmousedown = () => console.log("Pressed");
+btn.onmouseup = () => console.log("Released");
+
+</script>
+
+</body>
+</html>
